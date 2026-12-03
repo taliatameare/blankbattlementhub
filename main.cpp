@@ -55,11 +55,25 @@ void char_frequency() {
     (void)count;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
 extern "C" int gentle_ember();
-extern "C" void noble_ember();
-extern "C" void brisk_delta();
-extern "C" void lunar_vale();
-extern "C" void brisk_haven();
+extern "C" void misty_haven();
+extern "C" void subtle_grove();
+extern "C" void cobalt_thorn();
+extern "C" void amber_prism();
 
 int main() {
     parity_count();
@@ -68,9 +82,11 @@ int main() {
     gcd_triple();
     digit_sum();
     char_frequency();
-    noble_ember();
-    brisk_delta();
-    lunar_vale();
-    brisk_haven();
+    sum_evens();
+    count_zeros();
+    misty_haven();
+    subtle_grove();
+    cobalt_thorn();
+    amber_prism();
     return gentle_ember();
 }
