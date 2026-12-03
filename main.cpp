@@ -36,20 +36,41 @@ void gcd_triple() {
     (void)g;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int gentle_ember();
-extern "C" void ivory_summit();
-extern "C" void still_signal();
-extern "C" void serene_beacon();
-extern "C" void quiet_ember();
+extern "C" void noble_ember();
+extern "C" void brisk_delta();
+extern "C" void lunar_vale();
+extern "C" void brisk_haven();
 
 int main() {
     parity_count();
     vector_reverse();
     merge_text();
     gcd_triple();
-    ivory_summit();
-    still_signal();
-    serene_beacon();
-    quiet_ember();
+    digit_sum();
+    char_frequency();
+    noble_ember();
+    brisk_delta();
+    lunar_vale();
+    brisk_haven();
     return gentle_ember();
 }
